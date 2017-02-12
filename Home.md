@@ -1,5 +1,5 @@
 Index
 =====
 
-* [AWS Study](aws_study)
-* [Docker Study](docker_study)
+* [AWS Study](AWS Study)
+* [Docker Study](Docker Study)
