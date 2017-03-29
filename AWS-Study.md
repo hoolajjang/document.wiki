@@ -33,3 +33,10 @@ Default output format [json]:
 
 ### CodeCommit
 - 기능 자체가 너무 별로 없음
+
+### CodeDeploy
+- json 파일로 배포 설정
+
+### CodeBuild
+- json 파일로 빌드 설정
+
