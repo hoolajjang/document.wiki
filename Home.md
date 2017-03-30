@@ -1,4 +1,4 @@
 # Index
 
-- [AWS Study](AWS Study)
-- [Docker Study](Docker Study)
+- [AWS Study](AWS-Study)
+- [Docker Study](Docker-Study)
