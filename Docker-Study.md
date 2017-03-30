@@ -32,9 +32,9 @@ Docker Study
 ```shell
 docker run \
   --detach \
-  --env MYSQL_ROOT_PASSWORD="ever2489" \
-  --env MYSQL_USER="hoolajjang" \
-  --env MYSQL_PASSWORD="ever2489" \
+  --env MYSQL_ROOT_PASSWORD="****89" \
+  --env MYSQL_USER="****ng" \
+  --env MYSQL_PASSWORD="****89" \
   --env MYSQL_DATABASE="wordpress" \
   --name mysql-wp \
   --publish 3306:3306 \
