@@ -11,6 +11,7 @@
 ### CLI - 우선 이걸 익히는게 먼저인게 아닌가...
 - [AWS Document](https://aws.amazon.com/ko/cli/)
 - ssh 연결은 key pair로 하지만 aws cli 사용은 api 사용이기 때문에 별도의 credential이 존재
+- 해당 instance에 role을 부여하면 필요 없음
 - 키 등록이 기본
 ```shell
 $ aws configure
@@ -30,6 +31,9 @@ Default output format [json]:
 
 ### ECS
  - EC2 기반으로 한 docker container service
+
+### CloudFormation
+ - AWS Stack를 도식화해서 만들고 template를 만들 수 있음
 
 ### CodeCommit
 - 기능 자체가 너무 별로 없음
